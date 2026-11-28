@@ -1,0 +1,52 @@
+{% extends "main.html" %}
+
+{#- Landing page: hero band under the tabs, then the Markdown content of index.md -#}
+{% block tabs %}
+  {{ super() }}
+  <section class="yx-hero" aria-label="Introduction">
+    <div class="md-grid yx-hero__inner">
+      <div class="yx-hero__copy">
+        <a class="yx-hero__badge" href="{{ 'releases/' | url }}">
+          <span class="yx-hero__dot"></span>
+          Release v1.0.0 is out &middot; 2 January 2026
+        </a>
+        <h1>An Extensible Framework for <span>AI-Native</span> Cellular Networks</h1>
+        <p>
+          YESDR (<em>pronounced &ldquo;Yes Dee Are&rdquo;</em>) is a modular,
+          standard-oriented framework for end-to-end cellular wireless
+          experimentation&mdash;from PHY to Core Network&mdash;using
+          Software-Defined Radios.
+        </p>
+        <div class="yx-hero__actions">
+          <a href="{{ 'standards/specifications/' | url }}" class="md-button md-button--primary">
+            Read the specifications
+          </a>
+          <a href="{{ 'getinvolved/get_involved/' | url }}" class="md-button">
+            Get involved
+          </a>
+        </div>
+      </div>
+
+      <div class="yx-hero__art" aria-hidden="true">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-linejoin="round">
+            <polygon class="yx-ring yx-ring--4" points="200,20 356,110 356,290 200,380 44,290 44,110" />
+            <polygon class="yx-ring yx-ring--3" points="200,60 321,130 321,270 200,340 79,270 79,130" />
+            <polygon class="yx-ring yx-ring--2" points="200,100 287,150 287,250 200,300 113,250 113,150" />
+            <polygon class="yx-ring yx-ring--1" points="200,140 252,170 252,230 200,260 148,230 148,170" stroke-width="10" />
+          </g>
+          <polygon class="yx-core" points="200,178 219,189 219,211 200,222 181,211 181,189" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="md-grid">
+      <dl class="yx-stats">
+        <div><dt>15</dt><dd>Technical specifications</dd></div>
+        <div><dt>PHY&nbsp;&rarr;&nbsp;Core</dt><dd>End-to-end protocol stack</dd></div>
+        <div><dt>Python&nbsp;/&nbsp;C++</dt><dd>Prototype fast, deploy fast</dd></div>
+        <div><dt>SDR-agnostic</dt><dd>Unified hardware abstraction</dd></div>
+      </dl>
+    </div>
+  </section>
+{% endblock %}
