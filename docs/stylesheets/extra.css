@@ -1,14 +1,14 @@
 /* =========================================================
    YESDR — site theme
-   Brand navy from the logo (#00357a) + a violet accent.
+   Deep purple base (#2e1065) + a violet accent.
    ========================================================= */
 
 :root {
-  --yx-navy-900: #001a3d;
-  --yx-navy-800: #00245a;
-  --yx-navy-700: #00357a;   /* logo navy */
-  --yx-navy-600: #0b4aa2;
-  --yx-navy-500: #1f63c6;
+  --yx-base-900: #14072e;
+  --yx-base-800: #220d4f;
+  --yx-base-700: #2e1065;   /* deep purple */
+  --yx-base-600: #4c1fa8;
+  --yx-base-500: #6a3fd6;
   --yx-violet-500: #6d4ce8;
   --yx-violet-400: #9b85ff;
   --yx-violet-300: #c9bcff;
@@ -17,51 +17,51 @@
 
 /* ---------- Light scheme ---------- */
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: var(--yx-navy-700);
-  --md-primary-fg-color--light: var(--yx-navy-600);
-  --md-primary-fg-color--dark: var(--yx-navy-800);
+  --md-primary-fg-color: var(--yx-base-700);
+  --md-primary-fg-color--light: var(--yx-base-600);
+  --md-primary-fg-color--dark: var(--yx-base-800);
   --md-primary-bg-color: #ffffff;
   --md-primary-bg-color--light: rgba(255, 255, 255, 0.72);
   --md-accent-fg-color: var(--yx-violet-500);
   --md-accent-fg-color--transparent: rgba(109, 76, 232, 0.1);
 
-  --md-typeset-a-color: var(--yx-navy-600);
-  --md-default-fg-color--light: #4a5568;
+  --md-typeset-a-color: var(--yx-base-600);
+  --md-default-fg-color--light: #4f4766;
 
-  --yx-heading: #0a2342;
+  --yx-heading: #1c0f3d;
   --yx-surface: #ffffff;
-  --yx-surface-2: #f4f7fb;
-  --yx-border: #dbe3ee;
-  --yx-muted: #5b6b80;
-  --yx-th-bg: var(--yx-navy-700);
-  --yx-row-alt: #f7f9fc;
-  --yx-row-hover: #eaf3ff;
-  --yx-shadow: 0 1px 2px rgba(10, 35, 66, 0.06), 0 4px 16px rgba(10, 35, 66, 0.06);
-  --yx-shadow-hover: 0 2px 4px rgba(10, 35, 66, 0.08), 0 12px 28px rgba(10, 35, 66, 0.12);
+  --yx-surface-2: #f7f5fc;
+  --yx-border: #e5dff3;
+  --yx-muted: #625b78;
+  --yx-th-bg: var(--yx-base-700);
+  --yx-row-alt: #faf8fe;
+  --yx-row-hover: #f1ecff;
+  --yx-shadow: 0 1px 2px rgba(30, 11, 69, 0.06), 0 4px 16px rgba(30, 11, 69, 0.06);
+  --yx-shadow-hover: 0 2px 4px rgba(30, 11, 69, 0.08), 0 12px 28px rgba(30, 11, 69, 0.12);
 }
 
 /* ---------- Dark scheme ---------- */
 [data-md-color-scheme="slate"] {
-  --md-hue: 215;
-  --md-default-bg-color: #0b1422;
-  --md-primary-fg-color: var(--yx-navy-700);   /* matches the logo's background */
-  --md-primary-fg-color--light: var(--yx-navy-600);
-  --md-primary-fg-color--dark: var(--yx-navy-800);
+  --md-hue: 265;
+  --md-default-bg-color: #110a1f;
+  --md-primary-fg-color: var(--yx-base-700);
+  --md-primary-fg-color--light: var(--yx-base-600);
+  --md-primary-fg-color--dark: var(--yx-base-800);
   --md-primary-bg-color: #ffffff;
   --md-primary-bg-color--light: rgba(255, 255, 255, 0.72);
   --md-accent-fg-color: var(--yx-violet-400);
   --md-accent-fg-color--transparent: rgba(155, 133, 255, 0.12);
 
-  --md-typeset-a-color: #6fb7ff;
+  --md-typeset-a-color: #b9a7ff;
 
-  --yx-heading: #e8eef7;
-  --yx-surface: #111d30;
-  --yx-surface-2: #0f1a2b;
-  --yx-border: #22324a;
-  --yx-muted: #93a4bb;
-  --yx-th-bg: #13335f;
-  --yx-row-alt: #0f1a2b;
-  --yx-row-hover: #16263f;
+  --yx-heading: #eee9fa;
+  --yx-surface: #1a1230;
+  --yx-surface-2: #160f29;
+  --yx-border: #2f2548;
+  --yx-muted: #a59cbd;
+  --yx-th-bg: #3a1680;
+  --yx-row-alt: #160f29;
+  --yx-row-hover: #231940;
   --yx-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
   --yx-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
@@ -74,7 +74,7 @@
   box-shadow: none;
 }
 .md-header--shadow {
-  box-shadow: 0 2px 12px rgba(0, 20, 50, 0.25);
+  box-shadow: 0 2px 12px rgba(20, 7, 46, 0.3);
 }
 
 .md-header__button.md-logo {
@@ -326,7 +326,7 @@
 .yesdr-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(3, 12, 28, 0.9);
+  background: rgba(12, 5, 26, 0.9);
   backdrop-filter: blur(4px);
   display: none;
   z-index: 10000;
@@ -367,16 +367,16 @@
    ========================================================= */
 
 .md-footer {
-  background-color: var(--yx-navy-800);
+  background-color: var(--yx-base-800);
 }
 .md-footer-meta {
-  background-color: var(--yx-navy-900);
+  background-color: var(--yx-base-900);
 }
 [data-md-color-scheme="slate"] .md-footer {
-  background-color: #08111f;
+  background-color: #0d0819;
 }
 [data-md-color-scheme="slate"] .md-footer-meta {
-  background-color: #050b15;
+  background-color: #08050f;
 }
 .md-copyright a {
   color: rgba(255, 255, 255, 0.85);
@@ -409,8 +409,8 @@
   color: #ffffff;
   background:
     radial-gradient(1200px 500px at 85% 20%, rgba(155, 133, 255, 0.18), transparent 60%),
-    radial-gradient(800px 400px at 0% 100%, rgba(31, 99, 198, 0.35), transparent 60%),
-    linear-gradient(160deg, var(--md-primary-fg-color) 0%, var(--yx-navy-900) 100%);
+    radial-gradient(800px 400px at 0% 100%, rgba(106, 63, 214, 0.35), transparent 60%),
+    linear-gradient(160deg, var(--md-primary-fg-color) 0%, var(--yx-base-900) 100%);
 }
 [data-md-color-scheme="slate"] .yx-hero {
   border-bottom: 1px solid var(--yx-border);
@@ -508,12 +508,12 @@
   background: rgba(255, 255, 255, 0.08);
 }
 .yx-hero .md-button--primary {
-  color: var(--yx-navy-900);
+  color: var(--yx-base-900);
   background: var(--yx-violet-400);
   border-color: var(--yx-violet-400);
 }
 .yx-hero .md-button--primary:hover {
-  color: var(--yx-navy-900);
+  color: var(--yx-base-900);
   background: var(--yx-violet-300);
   border-color: var(--yx-violet-300);
 }

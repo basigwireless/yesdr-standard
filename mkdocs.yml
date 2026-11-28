@@ -6,7 +6,7 @@ site_description: Your Extensible Software Defined Radio – Modular Cellular Wi
 theme:
   name: material
   custom_dir: overrides
-  logo: images/YesDR_Logo_S.png
+  logo: images/YesDR_Logo_S_white.png
   favicon: images/YesDRLogo_Hex.png
 
   font:
