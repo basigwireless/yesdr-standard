@@ -5,7 +5,8 @@ site_description: Your Extensible Software Defined Radio – Modular Cellular Wi
 
 theme:
   name: material
-  logo: images/YesDR_Logo_S.png
+  custom_dir: overrides
+  logo: images/YesDR_Logo_S_white.png
   favicon: images/YesDRLogo_Hex.png
 
   font:
@@ -13,17 +14,30 @@ theme:
     code: JetBrains Mono
 
   palette:
-    scheme: default
-    primary: teal
-    accent: indigo
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
 
   features:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.footer
     - toc.integrate
+    - search.suggest
+    - search.highlight
     - content.code.copy
-    - image-zooom
 
 nav:
   - Home: index.md
@@ -76,7 +90,8 @@ nav:
 extra_css:
   - stylesheets/extra.css
   
-plugins: []
+plugins:
+  - search
 
 extra_javascript:
   - javascripts/disable-right-click.js
@@ -95,8 +110,17 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.superfences
-  - pymdownx.tabbed
+  - pymdownx.tabbed:
+      alternate_style: true
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 
 extra:
   generator: false
+
+copyright: >
+  &copy; 2026 YESDR Consortium &middot;
+  <a href="mailto:info@yesdr-standard.org">info@yesdr-standard.org</a>
